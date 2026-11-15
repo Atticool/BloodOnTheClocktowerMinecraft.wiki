@@ -1,0 +1,1 @@
+I'm using this wiki as a way to explain how to use the datapack and various commands in it, and also to explain how to set it up, but the last bit is low priority
